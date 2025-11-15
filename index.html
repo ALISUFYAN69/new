@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div id="animation-container" class="hidden">
+        <canvas id="fireworks-canvas"></canvas>
+    </div>
+
+    <div id="card-container" class="hidden">
+        
+        <div id="first-card" class="birthday-card">
+            <img id="cake-pic" src="./premium_photo-1663839412026-51a44cfadfb8.jpeg" alt="A lovely birthday cake">
+            <p class="wish-text">Happy Birthday Panda 🐼 🎀</p>
+            <button id="next-button">Next Wishes ✨</button>
+        </div>
+        
+        <div id="second-card" class="birthday-card hidden">
+            
+            <h2 class="second-card-title">🎉 To My Dear Panda 🐼 Anu 🎀</h2>
+            <div class="wishes-list">
+                
+                <div class="wish-item">
+                    <i class="fas fa-heart"></i>
+                    <p>May your day be filled with endless joy and laughter! Wishing you the happiest birthday!</p>
+                </div>
+
+                <div class="wish-item">
+                    <i class="fas fa-star"></i>
+                    <p>A very special day for a very special person! Always shine bright like a star, Anu!</p>
+                </div>
+
+                <div class="wish-item">
+                    <i class="fas fa-gift"></i>
+                    <p>Hope you get all the happiness and success you deserve. Happy Birthday!</p>
+                </div>
+
+                <div class="wish-item">
+                    <i class="fas fa-sun"></i>
+                    <p>Sending you warm wishes for a wonderful year ahead. Keep smiling!</p>
+                </div>
+                
+                <div class="wish-item">
+                    <i class="fas fa-cake-candles"></i>
+                    <p>Have an amazing day filled with cake, presents, and all your favorite things!</p>
+                </div>
+
+                <div class="wish-item">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <p>You bring so much light into the lives of those around you. Happy Birthday, Panda! Love you!</p>
+                </div>
+                
+                <div class="wish-item">
+                    <i class="fas fa-fire-extinguisher"></i>
+                    <p>Another year older, wiser, and more wonderful! Live life to the fullest!</p>
+                </div>
+                <div class="wish-item">
+                    <i class="fas fa-glass-cheers"></i>
+                    <p>Cheers to the best day of the year! Enjoy every single moment!</p>
+                </div>
+
+            </div>
+            
+            <p class="wish-end-note">With all my love ❤️</p>
+            
+        </div>
+    </div>
+
+    <div id="initial-message">
+        <h1>Waiting for the clock to strike 12... ⏳</h1>
+        <p>Target Date: <span id="target-display">Loading...</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
